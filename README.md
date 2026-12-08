@@ -8,6 +8,47 @@ mention it, labels every post with a local emotion model, and reports how people
 feel: the specific emotions that come up, plus the **mean, median, mode and
 outliers** of the sentiment.
 
+SentiBot is a five-step text pipeline. Each step is a standard NLP task.
+
+1. Query processing
+
+Your phrase is split into words (tokenised) and filler words are dropped (stopword removal).
+"How do people feel about AI?" becomes the search term ai.
+
+2. Retrieval (building the corpus)
+
+It pulls the most recent posts that mention the term from Reddit, Bluesky, Hacker News, news headlines and X.
+This set of posts is the corpus everything else runs on.
+
+3. Preprocessing (cleaning the text)
+
+Strips links, markup and quoted replies so only the author's own words remain.
+Drops deleted posts, bots, very short posts and non-English text.
+Keeps only posts that mention the term as a whole word ("AI", not "air").
+Removes near-duplicates so one copied post doesn't count twice.
+
+4. Emotion classification (the core model)
+
+The model is RoBERTa, a transformer, fine-tuned on GoEmotions: 58,000 Reddit comments hand-labelled with 27 emotions plus neutral.
+Each post is broken into subword tokens and the model outputs a probability for every emotion.
+It's multi-label: one post can be both "annoyance" and "disapproval". An emotion counts as expressed at probability 0.25 or higher.
+Example: "Mamdani is doing great work" → admiration 0.8.
+
+5. Scoring and aggregation
+
+Each post gets a valence score from −1 to +1: the probability on positive emotions minus the probability on negative ones.
+Across all posts it reports the mode (most expressed emotion), median, mean and outliers.
+
+How we know the model is decent
+
+Baseline: VADER, a word-list sentiment scorer with no machine learning.
+On the GoEmotions test set, the model gets polarity right 75% of the time against VADER's 62%.
+
+The other models in the project
+
+Stance and framing: a second transformer (DeBERTa) does zero-shot classification. It's asked whether a post implies a sentence like "the author supports X", so it needs no training data for new labels. This is the experimental part.
+Market tab: FinBERT, a model trained on financial text, scores WallStreetBets comments.
+
 It extends the BC3705 project *Predicting Electoral Outcomes and Financial Market
 Movements Through Sentiment Analysis* (Metla & Mitra). The original election,
 media-framing and market experiments are included as modules that run on the
