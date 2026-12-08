@@ -49,10 +49,7 @@ The other models in the project
 Stance and framing: a second transformer (DeBERTa) does zero-shot classification. It's asked whether a post implies a sentence like "the author supports X", so it needs no training data for new labels. This is the experimental part.
 Market tab: FinBERT, a model trained on financial text, scores WallStreetBets comments.
 
-It extends the BC3705 project *Predicting Electoral Outcomes and Financial Market
-Movements Through Sentiment Analysis* (Metla & Mitra). The original election,
-media-framing and market experiments are included as modules that run on the
-same pipeline.
+
 
 ## What it does
 
