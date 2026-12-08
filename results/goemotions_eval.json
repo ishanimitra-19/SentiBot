@@ -1,0 +1,86 @@
+{
+  "emotion_level": {
+    "n": 5427,
+    "macro_f1_threshold_0.5": 0.45,
+    "micro_f1_threshold_0.5": 0.586,
+    "macro_f1_by_threshold": {
+      "0.15": 0.493,
+      "0.2": 0.5,
+      "0.25": 0.505,
+      "0.3": 0.499,
+      "0.4": 0.478,
+      "0.5": 0.45
+    },
+    "micro_f1_by_threshold": {
+      "0.15": 0.578,
+      "0.2": 0.595,
+      "0.25": 0.605,
+      "0.3": 0.609,
+      "0.4": 0.605,
+      "0.5": 0.586
+    },
+    "top1_in_gold": 0.636,
+    "per_label_f1": {
+      "gratitude": 0.919,
+      "amusement": 0.829,
+      "love": 0.802,
+      "admiration": 0.7,
+      "fear": 0.671,
+      "neutral": 0.648,
+      "remorse": 0.636,
+      "joy": 0.6,
+      "sadness": 0.547,
+      "surprise": 0.525,
+      "desire": 0.496,
+      "optimism": 0.481,
+      "anger": 0.479,
+      "confusion": 0.463,
+      "disgust": 0.444,
+      "excitement": 0.435,
+      "curiosity": 0.429,
+      "approval": 0.403,
+      "disapproval": 0.376,
+      "caring": 0.372,
+      "embarrassment": 0.367,
+      "disappointment": 0.302,
+      "annoyance": 0.239,
+      "realization": 0.22,
+      "nervousness": 0.214,
+      "grief": 0.0,
+      "pride": 0.0,
+      "relief": 0.0
+    }
+  },
+  "polarity_level": {
+    "n": 5213,
+    "class_counts": {
+      "negative": 1122,
+      "neutral": 2139,
+      "positive": 1952
+    },
+    "emotion_model_valence": {
+      "accuracy": 0.749,
+      "macro_f1": 0.742,
+      "per_class_f1": {
+        "negative": 0.71,
+        "neutral": 0.695,
+        "positive": 0.82
+      }
+    },
+    "vader": {
+      "accuracy": 0.62,
+      "macro_f1": 0.604,
+      "per_class_f1": {
+        "negative": 0.569,
+        "neutral": 0.52,
+        "positive": 0.723
+      }
+    },
+    "majority_class": {
+      "label": "neutral",
+      "accuracy": 0.41,
+      "macro_f1": 0.194
+    }
+  },
+  "model": "SamLowe/roberta-base-go_emotions"
+}

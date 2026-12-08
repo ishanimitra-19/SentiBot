@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sentiscope"
+version = "1.0.0"
+description = "A general emotion and sentiment reader for public discourse, with election, framing and market modules."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy", "pandas", "scipy", "scikit-learn", "requests",
+    "torch", "transformers", "sentencepiece", "protobuf",
+    "vaderSentiment", "streamlit", "plotly", "lxml", "tzdata",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+sentibot = "sentiscope.cli:main"
+sentiscope = "sentiscope.cli:main"   # old name, kept so existing commands still work
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

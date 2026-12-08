@@ -1,0 +1,329 @@
+{
+  "n_races_total": 71,
+  "class_balance": {
+    "D": 46,
+    "R": 25
+  },
+  "sign_rule": {
+    "news_targeted_sentiment": {
+      "n": 15,
+      "accuracy": 0.6,
+      "balanced_accuracy": 0.568,
+      "macro_f1": 0.55,
+      "ties_predicted_R": 1,
+      "margin_correlation": {
+        "n": 15,
+        "pearson_r": 0.429,
+        "p_value": 0.1109,
+        "spearman_rho": 0.339,
+        "spearman_p": 0.216
+      },
+      "same_races": {
+        "class_balance": {
+          "D": 11,
+          "R": 4
+        },
+        "always_D": {
+          "n": 15,
+          "accuracy": 0.733,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.423
+        },
+        "prior_cycle_winner": {
+          "n": 14,
+          "accuracy": 0.429,
+          "balanced_accuracy": 0.636,
+          "macro_f1": 0.429
+        }
+      }
+    },
+    "news_vader_baseline": {
+      "n": 15,
+      "accuracy": 0.333,
+      "balanced_accuracy": 0.307,
+      "macro_f1": 0.306,
+      "ties_predicted_R": 0,
+      "margin_correlation": {
+        "n": 15,
+        "pearson_r": -0.039,
+        "p_value": 0.8908,
+        "spearman_rho": -0.014,
+        "spearman_p": 0.9597
+      },
+      "same_races": {
+        "class_balance": {
+          "D": 11,
+          "R": 4
+        },
+        "always_D": {
+          "n": 15,
+          "accuracy": 0.733,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.423
+        },
+        "prior_cycle_winner": {
+          "n": 14,
+          "accuracy": 0.429,
+          "balanced_accuracy": 0.636,
+          "macro_f1": 0.429
+        }
+      }
+    },
+    "reddit_stance": {
+      "n": 11,
+      "accuracy": 0.455,
+      "balanced_accuracy": 0.278,
+      "macro_f1": 0.312,
+      "ties_predicted_R": 0,
+      "margin_correlation": {
+        "n": 11,
+        "pearson_r": -0.478,
+        "p_value": 0.1371,
+        "spearman_rho": -0.565,
+        "spearman_p": 0.0702
+      },
+      "same_races": {
+        "class_balance": {
+          "D": 9,
+          "R": 2
+        },
+        "always_D": {
+          "n": 11,
+          "accuracy": 0.818,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.45
+        },
+        "prior_cycle_winner": {
+          "n": 11,
+          "accuracy": 0.455,
+          "balanced_accuracy": 0.667,
+          "macro_f1": 0.45
+        }
+      }
+    },
+    "reddit_vader_baseline": {
+      "n": 11,
+      "accuracy": 0.455,
+      "balanced_accuracy": 0.472,
+      "macro_f1": 0.411,
+      "ties_predicted_R": 1,
+      "margin_correlation": {
+        "n": 11,
+        "pearson_r": 0.469,
+        "p_value": 0.1455,
+        "spearman_rho": 0.491,
+        "spearman_p": 0.1252
+      },
+      "same_races": {
+        "class_balance": {
+          "D": 9,
+          "R": 2
+        },
+        "always_D": {
+          "n": 11,
+          "accuracy": 0.818,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.45
+        },
+        "prior_cycle_winner": {
+          "n": 11,
+          "accuracy": 0.455,
+          "balanced_accuracy": 0.667,
+          "macro_f1": 0.45
+        }
+      }
+    },
+    "always_D": {
+      "n": 71,
+      "accuracy": 0.648,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.393
+    },
+    "always_R": {
+      "n": 71,
+      "accuracy": 0.352,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.26
+    },
+    "prior_cycle_winner": {
+      "n": 69,
+      "accuracy": 0.797,
+      "balanced_accuracy": 0.844,
+      "macro_f1": 0.795
+    }
+  },
+  "cross_validated_models": {
+    "baseline_prior_margin": {
+      "features": [
+        "prior_margin"
+      ],
+      "winner": {
+        "n": 69,
+        "accuracy": 0.913,
+        "balanced_accuracy": 0.894,
+        "macro_f1": 0.902
+      },
+      "margin": {
+        "n": 69,
+        "mae": 6.95,
+        "rmse": 9.11,
+        "pearson_r": 0.87
+      }
+    },
+    "news_only": {
+      "features": [
+        "newsc_diff",
+        "news_log_ratio"
+      ],
+      "winner": {
+        "n": 17,
+        "accuracy": 0.588,
+        "balanced_accuracy": 0.417,
+        "macro_f1": 0.37
+      },
+      "margin": {
+        "n": 17,
+        "mae": 10.62,
+        "rmse": 13.36,
+        "pearson_r": -0.11
+      }
+    },
+    "reddit_only": {
+      "features": [
+        "redditc_diff",
+        "reddit_log_ratio"
+      ],
+      "winner": {
+        "n": 20,
+        "accuracy": 0.7,
+        "balanced_accuracy": 0.5,
+        "macro_f1": 0.412
+      },
+      "margin": {
+        "n": 20,
+        "mae": 11.3,
+        "rmse": 14.64,
+        "pearson_r": -0.203
+      },
+      "baseline_on_same_races": {
+        "winner": {
+          "n": 19,
+          "accuracy": 0.947,
+          "balanced_accuracy": 0.9,
+          "macro_f1": 0.927
+        },
+        "margin": {
+          "n": 19,
+          "mae": 5.95,
+          "rmse": 7.9,
+          "pearson_r": 0.778
+        }
+      }
+    },
+    "news_plus_prior": {
+      "n": 16,
+      "note": "too few races for five-fold CV"
+    },
+    "reddit_plus_prior": {
+      "features": [
+        "prior_margin",
+        "redditc_diff",
+        "reddit_log_ratio"
+      ],
+      "winner": {
+        "n": 19,
+        "accuracy": 0.895,
+        "balanced_accuracy": 0.8,
+        "macro_f1": 0.842
+      },
+      "margin": {
+        "n": 19,
+        "mae": 6.5,
+        "rmse": 8.55,
+        "pearson_r": 0.737
+      },
+      "baseline_on_same_races": {
+        "winner": {
+          "n": 19,
+          "accuracy": 0.947,
+          "balanced_accuracy": 0.9,
+          "macro_f1": 0.927
+        },
+        "margin": {
+          "n": 19,
+          "mae": 5.95,
+          "rmse": 7.9,
+          "pearson_r": 0.778
+        }
+      }
+    },
+    "all_text_plus_prior": {
+      "n": 15,
+      "note": "too few races for five-fold CV"
+    }
+  },
+  "sentiment_vs_swing": {
+    "reddit_stance_diff": {
+      "vs_swing": {
+        "n": 11,
+        "pearson_r": 0.349,
+        "p_value": 0.2934,
+        "spearman_rho": 0.173,
+        "spearman_p": 0.6107
+      },
+      "vs_margin": {
+        "n": 11,
+        "pearson_r": -0.478,
+        "p_value": 0.1371,
+        "spearman_rho": -0.565,
+        "spearman_p": 0.0702
+      }
+    },
+    "reddit_stance_score_diff": {
+      "vs_swing": {
+        "n": 11,
+        "pearson_r": 0.179,
+        "p_value": 0.5987,
+        "spearman_rho": -0.082,
+        "spearman_p": 0.811
+      },
+      "vs_margin": {
+        "n": 11,
+        "pearson_r": -0.436,
+        "p_value": 0.1804,
+        "spearman_rho": -0.364,
+        "spearman_p": 0.2716
+      }
+    },
+    "news_sentiment_diff": {
+      "vs_swing": {
+        "n": 14,
+        "pearson_r": -0.001,
+        "p_value": 0.9959,
+        "spearman_rho": 0.046,
+        "spearman_p": 0.8755
+      },
+      "vs_margin": {
+        "n": 15,
+        "pearson_r": 0.429,
+        "p_value": 0.1109,
+        "spearman_rho": 0.339,
+        "spearman_p": 0.216
+      }
+    }
+  },
+  "data": {
+    "races_in_table": 71,
+    "races_with_news_collected": 32,
+    "headlines_collected": 712,
+    "headlines_by_route": {
+      "r/politics": 575,
+      "gdelt": 137
+    },
+    "headline_candidate_pairs": 730,
+    "races_with_reddit_collected": 29,
+    "reddit_comments": 571,
+    "min_mentions_per_race": 5,
+    "zero_shot_model": "MoritzLaurer/deberta-v3-base-zeroshot-v2.0"
+  }
+}

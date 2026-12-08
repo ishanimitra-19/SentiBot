@@ -1,0 +1,172 @@
+{
+  "headlines_per_outlet": {
+    "CNN": 31,
+    "Common Dreams": 24,
+    "Fox News": 55,
+    "NBC News": 47,
+    "New York Times": 24,
+    "Newsweek": 45,
+    "The Hill": 43
+  },
+  "races": 26,
+  "chi_square": {
+    "chi2": 2.95,
+    "dof": 6,
+    "p_value": 0.815,
+    "cramers_v": 0.105,
+    "frames_tested": [
+      "Political",
+      "(other frames pooled)"
+    ]
+  },
+  "jensen_shannon_distance": {
+    "CNN vs Common Dreams": 0.487,
+    "CNN vs Fox News": 0.333,
+    "CNN vs NBC News": 0.31,
+    "CNN vs New York Times": 0.334,
+    "CNN vs Newsweek": 0.412,
+    "CNN vs The Hill": 0.307,
+    "Common Dreams vs Fox News": 0.423,
+    "Common Dreams vs NBC News": 0.411,
+    "Common Dreams vs New York Times": 0.482,
+    "Common Dreams vs Newsweek": 0.368,
+    "Common Dreams vs The Hill": 0.298,
+    "Fox News vs NBC News": 0.308,
+    "Fox News vs New York Times": 0.513,
+    "Fox News vs Newsweek": 0.348,
+    "Fox News vs The Hill": 0.375,
+    "NBC News vs New York Times": 0.385,
+    "NBC News vs Newsweek": 0.385,
+    "NBC News vs The Hill": 0.291,
+    "New York Times vs Newsweek": 0.457,
+    "New York Times vs The Hill": 0.302,
+    "Newsweek vs The Hill": 0.367
+  },
+  "top_frames": {
+    "CNN": {
+      "Political": 0.581,
+      "Public opinion": 0.097,
+      "External regulation and reputation": 0.097,
+      "Capacity and resources": 0.065
+    },
+    "Common Dreams": {
+      "Political": 0.458,
+      "External regulation and reputation": 0.125,
+      "Crime and punishment": 0.083,
+      "Security and defense": 0.083
+    },
+    "Fox News": {
+      "Political": 0.491,
+      "Public opinion": 0.127,
+      "Capacity and resources": 0.091,
+      "Security and defense": 0.091
+    },
+    "NBC News": {
+      "Political": 0.553,
+      "Legality, constitutionality and jurisprudence": 0.085,
+      "Crime and punishment": 0.064,
+      "External regulation and reputation": 0.064
+    },
+    "New York Times": {
+      "Political": 0.417,
+      "External regulation and reputation": 0.208,
+      "Crime and punishment": 0.167,
+      "Legality, constitutionality and jurisprudence": 0.083
+    },
+    "Newsweek": {
+      "Political": 0.444,
+      "Public opinion": 0.156,
+      "External regulation and reputation": 0.111,
+      "Fairness and equality": 0.089
+    },
+    "The Hill": {
+      "Political": 0.535,
+      "External regulation and reputation": 0.116,
+      "Public opinion": 0.093,
+      "Crime and punishment": 0.07
+    }
+  },
+  "headlines_framed": 681,
+  "headlines_in_matched_races": 672,
+  "distribution": {
+    "CNN": {
+      "Capacity and resources": 0.0645,
+      "Legality, constitutionality and jurisprudence": 0.0323,
+      "Crime and punishment": 0.0323,
+      "Health and safety": 0.0323,
+      "Public opinion": 0.0968,
+      "Political": 0.5806,
+      "External regulation and reputation": 0.0968,
+      "Other": 0.0645
+    },
+    "Common Dreams": {
+      "Economic": 0.0417,
+      "Morality": 0.0833,
+      "Fairness and equality": 0.0417,
+      "Crime and punishment": 0.0833,
+      "Security and defense": 0.0833,
+      "Public opinion": 0.0833,
+      "Political": 0.4583,
+      "External regulation and reputation": 0.125
+    },
+    "Fox News": {
+      "Capacity and resources": 0.0909,
+      "Morality": 0.0182,
+      "Fairness and equality": 0.0182,
+      "Legality, constitutionality and jurisprudence": 0.0182,
+      "Policy prescription and evaluation": 0.0182,
+      "Crime and punishment": 0.0182,
+      "Security and defense": 0.0909,
+      "Health and safety": 0.0364,
+      "Quality of life": 0.0182,
+      "Public opinion": 0.1273,
+      "Political": 0.4909,
+      "External regulation and reputation": 0.0364,
+      "Other": 0.0182
+    },
+    "NBC News": {
+      "Capacity and resources": 0.0426,
+      "Morality": 0.0213,
+      "Legality, constitutionality and jurisprudence": 0.0851,
+      "Crime and punishment": 0.0638,
+      "Security and defense": 0.0638,
+      "Quality of life": 0.0213,
+      "Public opinion": 0.0426,
+      "Political": 0.5532,
+      "External regulation and reputation": 0.0638,
+      "Other": 0.0426
+    },
+    "New York Times": {
+      "Legality, constitutionality and jurisprudence": 0.0833,
+      "Crime and punishment": 0.1667,
+      "Health and safety": 0.0417,
+      "Public opinion": 0.0417,
+      "Political": 0.4167,
+      "External regulation and reputation": 0.2083,
+      "Other": 0.0417
+    },
+    "Newsweek": {
+      "Fairness and equality": 0.0889,
+      "Legality, constitutionality and jurisprudence": 0.0444,
+      "Policy prescription and evaluation": 0.0222,
+      "Crime and punishment": 0.0222,
+      "Security and defense": 0.0889,
+      "Public opinion": 0.1556,
+      "Political": 0.4444,
+      "External regulation and reputation": 0.1111,
+      "Other": 0.0222
+    },
+    "The Hill": {
+      "Economic": 0.0233,
+      "Morality": 0.0465,
+      "Legality, constitutionality and jurisprudence": 0.0465,
+      "Crime and punishment": 0.0698,
+      "Security and defense": 0.0233,
+      "Health and safety": 0.0233,
+      "Public opinion": 0.093,
+      "Political": 0.5349,
+      "External regulation and reputation": 0.1163,
+      "Other": 0.0233
+    }
+  }
+}

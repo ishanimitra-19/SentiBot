@@ -1,0 +1,15 @@
+numpy
+pandas
+scipy
+scikit-learn
+requests
+torch
+transformers
+sentencepiece
+protobuf
+vaderSentiment
+streamlit
+plotly
+lxml
+tzdata
+pytest

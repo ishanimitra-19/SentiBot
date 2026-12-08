@@ -1,0 +1,72 @@
+race_id,state,office,special,dem,rep,dem_party,rep_party,dem_pct,rep_pct,margin,winner,prior_margin,swing,status
+AK-GOV,Alaska,Governor,False,Jonathan Kreiss-Tomkins,Bernadette Wilson,Democratic,Republican,51.1,27.9,23.2,D,-26.1,49.3,Incumbent term-limited. Democratic gain.
+AK-SEN,Alaska,Senate,False,Mary Peltola,Dan S. Sullivan,Democratic,Republican,50.1,45.8,4.3,D,-12.7,17.0,Incumbent lost reelection. Democratic gain.
+AL-GOV,Alabama,Governor,False,Doug Jones,Tommy Tuberville,Democratic,Republican,47.9,51.8,-3.9,R,-37.7,33.8,Incumbent term-limited. Republican hold.
+AL-SEN,Alabama,Senate,False,Everett Wess,Barry Moore,Democratic,Republican,45.2,54.7,-9.5,R,-20.4,10.9,Incumbent retired to run for governor.[18] Republican hold.
+AR-GOV,Arkansas,Governor,False,Fredrick Love,Sarah Huckabee Sanders,Democratic,Republican,38.6,53.8,-15.2,R,-27.8,12.6,Incumbent re-elected.
+AR-SEN,Arkansas,Senate,False,Hallie Shoffner,Tom Cotton,Democratic,Republican,42.5,54.2,-11.7,R,-33.0,21.3,Incumbent reelected.
+AZ-GOV,Arizona,Governor,False,Katie Hobbs,Andy Biggs,Democratic,Republican,55.7,42.5,13.2,D,0.6,12.6,Incumbent re-elected.
+CA-GOV,California,Governor,False,Xavier Becerra,Steve Hilton,Democratic,Republican,65.7,34.3,31.4,D,18.4,13.0,Incumbent term-limited. Democratic hold.
+CO-GOV,Colorado,Governor,False,Phil Weiser,Victor Marx,Democratic,Republican,61.1,33.2,27.9,D,19.3,8.6,Incumbent term-limited. Democratic hold.
+CO-SEN,Colorado,Senate,False,John Hickenlooper,Mark Baisley,Democratic,Republican,60.5,35.0,25.5,D,9.3,16.2,Incumbent reelected.
+CT-GOV,Connecticut,Governor,False,Ned Lamont,Ryan Fazio,Democratic,Republican,59.6,40.4,19.2,D,12.9,6.3,Incumbent re-elected.
+DE-SEN,Delaware,Senate,False,Chris Coons,Michael Katz,Democratic,Republican,63.4,36.3,27.1,D,21.5,5.6,Incumbent reelected.
+FL-GOV,Florida,Governor,False,David Jolly,Byron Donalds,Democratic,Republican,48.7,50.0,-1.3,R,-19.4,18.1,Incumbent term-limited. Republican hold.
+FL-SEN-S,Florida,Senate,True,Angie Nixon,Ashley Moody,Democratic,Republican,48.0,50.9,-2.9,R,,,Interim appointee elected.
+GA-GOV,Georgia,Governor,False,Keisha Lance Bottoms,Rick Jackson,Democratic,Republican,54.3,45.7,8.6,D,-7.5,16.1,Incumbent term-limited. Democratic gain.
+GA-SEN,Georgia,Senate,False,Jon Ossoff,Mike Collins,Democratic,Republican,59.0,41.0,18.0,D,0.9,17.1,Incumbent reelected.
+HI-GOV,Hawaii,Governor,False,Josh Green,Gary Cordery,Democratic,Republican,72.6,27.4,45.2,D,26.4,18.8,Incumbent re-elected.
+IA-GOV,Iowa,Governor,False,Rob Sand,Zach Lahn,Democratic,Republican,55.5,44.4,11.1,D,-18.5,29.6,Incumbent retiring.[10] Democratic gain.
+IA-SEN,Iowa,Senate,False,Josh Turek,Ashley Hinson,Democratic,Republican,50.5,46.3,4.2,D,-6.6,10.8,Incumbent retired. Democratic gain.
+ID-GOV,Idaho,Governor,False,Terri Pickens,Brad Little,Democratic,Republican,32.2,56.9,-24.7,R,-40.2,15.5,Incumbent re-elected.
+ID-SEN,Idaho,Senate,False,Todd Achilles,Jim Risch,Independent,Republican,33.6,56.5,-22.9,R,-29.3,6.4,Incumbent reelected.
+IL-GOV,Illinois,Governor,False,JB Pritzker,Darren Bailey,Democratic,Republican,60.8,35.8,25.0,D,12.5,12.5,Incumbent re-elected.
+IL-SEN,Illinois,Senate,False,Juliana Stratton,Don Tracy,Democratic,Republican,62.1,36.3,25.8,D,16.0,9.8,Incumbent retired.[19] Democratic hold.
+KS-GOV,Kansas,Governor,False,Cindy Holscher,Ty Masterson,Democratic,Republican,50.5,49.5,1.0,D,2.2,-1.2,Incumbent term-limited. Democratic hold.
+KS-SEN,Kansas,Senate,False,Adam Hamilton,Roger Marshall,Democratic,Republican,51.2,45.8,5.4,D,-11.4,16.8,Incumbent lost reelection. Democratic gain.
+KY-SEN,Kentucky,Senate,False,Charles Booker,Andy Barr,Democratic,Republican,42.9,55.0,-12.1,R,-19.6,7.5,Incumbent retired.[21] Republican hold.
+LA-SEN,Louisiana,Senate,False,Jamie Davis,Julia Letlow,Democratic,Republican,49.1,50.9,-1.8,R,-40.3,38.5,Incumbent lost renomination.[30] Republican hold.
+MA-GOV,Massachusetts,Governor,False,Maura Healey,Mike Minogue,Democratic,Republican,62.3,34.3,28.0,D,29.1,-1.1,Incumbent re-elected.
+MA-SEN,Massachusetts,Senate,False,Ed Markey,John Deaton,Democratic,Republican,63.7,31.7,32.0,D,33.2,-1.2,Incumbent reelected.
+MD-GOV,Maryland,Governor,False,Wes Moore,Dan Cox,Democratic,Republican,65.5,30.4,35.1,D,32.4,2.7,Incumbent re-elected.
+ME-GOV,Maine,Governor,False,Hannah Pingree,Robert B. Charles,Democratic,Republican,54.2,37.7,16.5,D,13.3,3.2,Incumbent term-limited. Democratic hold.
+ME-SEN,Maine,Senate,False,Troy Jackson,Susan Collins,Democratic,Republican,52.8,47.1,5.7,D,-8.6,14.3,Incumbent lost reelection. Democratic gain.
+MI-GOV,Michigan,Governor,False,Jocelyn Benson,John James,Democratic,Republican,54.6,43.7,10.9,D,10.6,0.3,Incumbent term-limited. Democratic hold.
+MI-SEN,Michigan,Senate,False,Abdul El-Sayed,Mike Rogers,Democratic,Republican,52.6,45.4,7.2,D,1.7,5.5,Incumbent retired. Democratic hold.
+MN-GOV,Minnesota,Governor,False,Amy Klobuchar,Lisa Demuth,DFL,Republican,55.5,42.6,12.9,D,7.7,5.2,Incumbent retired.[8] DFL hold.
+MN-SEN,Minnesota,Senate,False,Peggy Flanagan,Michele Tafoya,DFL,Republican,53.7,43.6,10.1,D,5.3,4.8,Incumbent retired. DFL hold.
+MS-SEN,Mississippi,Senate,False,Scott Colom,Cindy Hyde-Smith,Democratic,Republican,49.4,48.5,0.9,D,-10.0,10.9,Incumbent lost reelection. Democratic gain.
+MT-SEN,Montana,Senate,False,Seth Bodnar,Kurt Alme,Independent,Republican,37.7,48.1,-10.4,R,-10.0,-0.4,Incumbent retired. Republican hold.
+NC-SEN,North Carolina,Senate,False,Roy Cooper,Michael Whatley,Democratic,Republican,58.8,39.1,19.7,D,-1.8,21.5,Incumbent retired.[26] Democratic gain.
+NE-GOV,Nebraska,Governor,False,Lynne Walz,Jim Pillen,Democratic,Republican,42.7,50.2,-7.5,R,-23.4,15.9,Incumbent re-elected.
+NE-SEN,Nebraska,Senate,False,Dan Osborn,Pete Ricketts,Independent,Republican,44.2,49.8,-5.6,R,-38.3,32.7,Incumbent reelected.
+NH-GOV,New Hampshire,Governor,False,Cinde Warmington,Kelly Ayotte,Democratic,Republican,47.1,51.4,-4.3,R,-15.5,11.2,Incumbent re-elected.
+NH-SEN,New Hampshire,Senate,False,Chris Pappas,John E. Sununu,Democratic,Republican,55.9,42.2,13.7,D,15.7,-2.0,Incumbent retired.[25] Democratic hold.
+NJ-SEN,New Jersey,Senate,False,Cory Booker,Justin Murphy,Democratic,Republican,62.6,34.7,27.9,D,16.3,11.6,Incumbent reelected.
+NM-GOV,New Mexico,Governor,False,Deb Haaland,Gregg Hull,Democratic,Republican,57.4,42.6,14.8,D,6.4,8.4,Incumbent term-limited. Democratic hold.
+NM-SEN,New Mexico,Senate,False,Ben Ray Luján,Larry Marker,Democratic,Republican,63.3,36.7,26.6,D,6.1,20.5,Incumbent reelected.
+NV-GOV,Nevada,Governor,False,Aaron Ford,Joe Lombardo,Democratic,Republican,51.6,44.0,7.6,D,-1.5,9.1,Incumbent lost re-election. Democratic gain.
+NY-GOV,New York,Governor,False,Kathy Hochul,Bruce Blakeman,Democratic,Republican,59.8,40.0,19.8,D,6.4,13.4,Incumbent re-elected.
+OH-GOV,Ohio,Governor,False,Amy Acton,Vivek Ramaswamy,Democratic,Republican,52.5,44.2,8.3,D,-25.0,33.3,Incumbent term-limited. Democratic gain.
+OH-SEN-S,Ohio,Senate,True,Sherrod Brown,Jon Husted,Democratic,Republican,50.2,44.9,5.3,D,,,Interim appointee lost election. Democratic gain.
+OK-GOV,Oklahoma,Governor,False,Cyndi Munson,Mike Mazzei,Democratic,Republican,45.9,51.9,-6.0,R,-13.6,7.6,Incumbent term-limited. Republican hold.
+OK-SEN,Oklahoma,Senate,False,N'Kiyla Jasmine Thomas,Kevin Hern,Democratic,Republican,39.3,57.2,-17.9,R,-30.1,12.2,Interim appointee ineligible to run.[27] Republican hold.
+OR-GOV,Oregon,Governor,False,Tina Kotek,Christine Drazan,Democratic,Republican,53.2,43.8,9.4,D,3.4,6.0,Incumbent re-elected.
+OR-SEN,Oregon,Senate,False,Jeff Merkley,David Brock Smith,Democratic,Republican,58.0,38.7,19.3,D,17.6,1.7,Incumbent reelected.
+PA-GOV,Pennsylvania,Governor,False,Josh Shapiro,Stacy Garrity,Democratic,Republican,60.6,38.1,22.5,D,14.8,7.7,Incumbent re-elected.
+RI-GOV,Rhode Island,Governor,False,Helena Foulkes,Ken Block,Democratic,Independent,57.7,27.8,29.9,D,19.0,10.9,Incumbent lost renomination. Democratic hold.
+RI-SEN,Rhode Island,Senate,False,Jack Reed,Raymond McKay,Democratic,Republican,66.8,29.3,37.5,D,33.2,4.3,Incumbent reelected.
+SC-GOV,South Carolina,Governor,False,Jermaine Johnson,Alan Wilson,Democratic,Republican,47.1,51.6,-4.5,R,-17.4,12.9,Incumbent term-limited. Republican hold.
+SC-SEN,South Carolina,Senate,False,Annie Andrews,Darline Graham,Democratic,Republican,51.1,46.6,4.5,D,-10.3,14.8,Interim appointee lost election. Democratic gain.
+SD-GOV,South Dakota,Governor,False,Dan Ahlers,Larry Rhoden,Democratic,Republican,36.5,63.5,-27.0,R,-26.8,-0.2,Incumbent elected to full term.
+SD-SEN,South Dakota,Senate,False,Brian Bengs,Mike Rounds,Independent,Republican,39.5,60.5,-21.0,R,-31.4,10.4,Incumbent reelected.
+TN-GOV,Tennessee,Governor,False,Jerri Green,Marsha Blackburn,Democratic,Republican,43.0,45.5,-2.5,R,-32.0,29.5,Incumbent term-limited. Republican hold.
+TN-SEN,Tennessee,Senate,False,Marquita Bradshaw,Bill Hagerty,Democratic,Republican,42.9,55.1,-12.2,R,-27.0,14.8,Incumbent reelected.
+TX-GOV,Texas,Governor,False,Gina Hinojosa,Greg Abbott,Democratic,Republican,52.8,45.7,7.1,D,-10.9,18.0,Incumbent lost re-election. Democratic gain.
+TX-SEN,Texas,Senate,False,James Talarico,Ken Paxton,Democratic,Republican,55.1,43.0,12.1,D,-9.6,21.7,Incumbent lost renomination in runoff. Democratic gain.
+VA-SEN,Virginia,Senate,False,Mark Warner,Bert Mizusawa,Democratic,Republican,61.6,38.1,23.5,D,12.1,11.4,Incumbent reelected.
+VT-GOV,Vermont,Governor,False,Amanda Janoo,Phil Scott,Democratic,Republican,45.8,52.4,-6.6,R,-47.0,40.4,Incumbent re-elected.
+WI-GOV,Wisconsin,Governor,False,David Crowley,Tom Tiffany,Democratic,Republican,54.0,46.0,8.0,D,3.4,4.6,Incumbent retiring.[9] Democratic hold.
+WV-SEN,West Virginia,Senate,False,Rachel Fetty Anderson,Shelley Moore Capito,Democratic,Republican,37.9,58.3,-20.4,R,-43.3,22.9,Incumbent reelected.
+WY-GOV,Wyoming,Governor,False,Rebecca Bextel,Eric Barlow,Constitution,Republican,16.7,68.1,-51.4,R,-58.3,6.9,Incumbent term-limited. Republican hold.
+WY-SEN,Wyoming,Senate,False,James W. Byrd,Harriet Hageman,Democratic,Republican,34.6,64.9,-30.3,R,-46.2,15.9,Incumbent retired.[28] Republican hold.

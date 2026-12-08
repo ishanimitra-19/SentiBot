@@ -1,0 +1,519 @@
+{
+  "query": "mamdani",
+  "params": {
+    "sources": [
+      "reddit",
+      "bluesky",
+      "hackernews",
+      "news"
+    ],
+    "subreddits": [
+      "nyc",
+      "politics",
+      "news",
+      "newyorkcity"
+    ],
+    "limit_per_source": 200,
+    "since": null,
+    "until": null,
+    "stance": true,
+    "fast": false,
+    "run_at": "2026-12-08T02:50:56+00:00"
+  },
+  "summary": {
+    "n": 201,
+    "verdict": "evenly split",
+    "polarity_shares": {
+      "positive": 0.2587,
+      "negative": 0.2786,
+      "neutral_or_mixed": 0.4627
+    },
+    "valence": {
+      "mean": 0.0153,
+      "mean_ci95": [
+        -0.0404,
+        0.0772
+      ],
+      "engagement_weighted_mean": 0.0116,
+      "median": 0.0029,
+      "mode_band": "neutral / mixed",
+      "std": 0.4149,
+      "q1": -0.2511,
+      "q3": 0.218,
+      "iqr": 0.4692,
+      "min": -0.867,
+      "max": 0.9364,
+      "band_shares": {
+        "very negative": 0.0647,
+        "negative": 0.2139,
+        "neutral / mixed": 0.4627,
+        "positive": 0.1343,
+        "very positive": 0.1244
+      }
+    },
+    "emotion": {
+      "mode": "neutral",
+      "mode_excluding_neutral": "approval",
+      "median_post_emotion": "neutral",
+      "dominant_counts": {
+        "neutral": 117,
+        "annoyance": 13,
+        "curiosity": 12,
+        "admiration": 9,
+        "approval": 8,
+        "disapproval": 7,
+        "amusement": 5,
+        "confusion": 4,
+        "fear": 4,
+        "anger": 3,
+        "optimism": 3,
+        "caring": 3,
+        "desire": 3,
+        "disappointment": 2,
+        "sadness": 2,
+        "love": 2,
+        "joy": 1,
+        "realization": 1,
+        "nervousness": 1,
+        "gratitude": 1
+      },
+      "dominant_shares": {
+        "neutral": 0.5821,
+        "annoyance": 0.0647,
+        "curiosity": 0.0597,
+        "admiration": 0.0448,
+        "approval": 0.0398,
+        "disapproval": 0.0348,
+        "amusement": 0.0249,
+        "confusion": 0.0199,
+        "fear": 0.0199,
+        "anger": 0.0149,
+        "optimism": 0.0149,
+        "caring": 0.0149,
+        "desire": 0.0149,
+        "disappointment": 0.01,
+        "sadness": 0.01,
+        "love": 0.01,
+        "joy": 0.005,
+        "realization": 0.005,
+        "nervousness": 0.005,
+        "gratitude": 0.005
+      },
+      "expressed_counts": {
+        "approval": 22,
+        "annoyance": 21,
+        "curiosity": 19,
+        "disapproval": 18,
+        "admiration": 12,
+        "confusion": 7,
+        "love": 6,
+        "amusement": 5,
+        "optimism": 5,
+        "fear": 5,
+        "anger": 4,
+        "caring": 4,
+        "desire": 4,
+        "disappointment": 2,
+        "sadness": 2,
+        "joy": 2,
+        "realization": 2,
+        "nervousness": 1,
+        "surprise": 1,
+        "disgust": 1,
+        "gratitude": 1,
+        "excitement": 1
+      },
+      "expressed_shares": {
+        "approval": 0.1095,
+        "annoyance": 0.1045,
+        "curiosity": 0.0945,
+        "disapproval": 0.0896,
+        "admiration": 0.0597,
+        "confusion": 0.0348,
+        "love": 0.0299,
+        "amusement": 0.0249,
+        "optimism": 0.0249,
+        "fear": 0.0249,
+        "anger": 0.0199,
+        "caring": 0.0199,
+        "desire": 0.0199,
+        "disappointment": 0.01,
+        "sadness": 0.01,
+        "joy": 0.01,
+        "realization": 0.01,
+        "nervousness": 0.005,
+        "surprise": 0.005,
+        "disgust": 0.005,
+        "gratitude": 0.005,
+        "excitement": 0.005
+      },
+      "express_threshold": 0.25,
+      "posts_expressing_an_emotion": 112,
+      "share_expressing_an_emotion": 0.5572,
+      "share_neutral": 0.5821,
+      "mean_profile": {
+        "neutral": 0.4864,
+        "approval": 0.0821,
+        "annoyance": 0.0611,
+        "disapproval": 0.0582,
+        "curiosity": 0.0419,
+        "admiration": 0.0304,
+        "confusion": 0.0299,
+        "realization": 0.0224,
+        "optimism": 0.0224,
+        "disappointment": 0.0215,
+        "anger": 0.0194,
+        "amusement": 0.0187,
+        "fear": 0.0157,
+        "caring": 0.0153,
+        "desire": 0.0142,
+        "love": 0.0114,
+        "sadness": 0.011,
+        "joy": 0.0094,
+        "disgust": 0.006,
+        "gratitude": 0.0046,
+        "excitement": 0.0043,
+        "surprise": 0.0036,
+        "nervousness": 0.0031,
+        "embarrassment": 0.0023,
+        "relief": 0.0016,
+        "remorse": 0.0011,
+        "pride": 0.001,
+        "grief": 0.0007
+      },
+      "ekman_shares": {
+        "neutral": 0.5821,
+        "joy": 0.1741,
+        "anger": 0.1144,
+        "surprise": 0.0846,
+        "fear": 0.0249,
+        "sadness": 0.0199
+      }
+    },
+    "median_post_index": 120,
+    "outliers": {
+      "tukey_fences": [
+        -0.9549,
+        0.9218
+      ],
+      "tukey_low": [],
+      "tukey_high": [
+        181,
+        72
+      ],
+      "outer_fences": [
+        -1.6587,
+        1.6256
+      ],
+      "extreme_low": [],
+      "extreme_high": [],
+      "share_outside_inner_fences": 0.01,
+      "modified_z": [],
+      "rare_emotions": [
+        {
+          "emotion": "joy",
+          "share": 0.005,
+          "indices": [
+            34
+          ]
+        },
+        {
+          "emotion": "gratitude",
+          "share": 0.005,
+          "indices": [
+            163
+          ]
+        },
+        {
+          "emotion": "sadness",
+          "share": 0.01,
+          "indices": [
+            22
+          ]
+        },
+        {
+          "emotion": "love",
+          "share": 0.01,
+          "indices": [
+            195
+          ]
+        },
+        {
+          "emotion": "anger",
+          "share": 0.0149,
+          "indices": [
+            53,
+            13,
+            21
+          ]
+        },
+        {
+          "emotion": "optimism",
+          "share": 0.0149,
+          "indices": [
+            139,
+            89
+          ]
+        },
+        {
+          "emotion": "caring",
+          "share": 0.0149,
+          "indices": [
+            136,
+            44
+          ]
+        },
+        {
+          "emotion": "desire",
+          "share": 0.0149,
+          "indices": [
+            76,
+            59,
+            48
+          ]
+        },
+        {
+          "emotion": "confusion",
+          "share": 0.0199,
+          "indices": [
+            165,
+            17,
+            149
+          ]
+        },
+        {
+          "emotion": "fear",
+          "share": 0.0199,
+          "indices": [
+            74,
+            46,
+            66
+          ]
+        },
+        {
+          "emotion": "amusement",
+          "share": 0.0249,
+          "indices": [
+            65,
+            30,
+            72
+          ]
+        }
+      ],
+      "most_negative": [
+        53,
+        13,
+        22,
+        158,
+        74
+      ],
+      "most_positive": [
+        181,
+        72,
+        163,
+        34,
+        151
+      ]
+    },
+    "by_source_counts": {
+      "reddit": 164,
+      "hackernews": 37
+    },
+    "by_source": {
+      "hackernews": {
+        "n": 37,
+        "mean_valence": 0.104,
+        "median_valence": 0.0356,
+        "mode_emotion": "approval",
+        "share_negative": 0.1622,
+        "share_positive": 0.2703
+      },
+      "reddit": {
+        "n": 164,
+        "mean_valence": -0.0047,
+        "median_valence": -0.0019,
+        "mode_emotion": "annoyance",
+        "share_negative": 0.3049,
+        "share_positive": 0.2561
+      }
+    },
+    "baseline": {
+      "vader_mean": 0.0869,
+      "vader_median": 0.0,
+      "pearson_r_valence_vs_vader": 0.4414,
+      "sign_agreement_when_both_take_a_side": 0.76,
+      "n_both_take_a_side": 100
+    },
+    "timeline": [
+      {
+        "day": "2026-10-10",
+        "mean_valence": -0.0561,
+        "n": 92
+      },
+      {
+        "day": "2026-10-12",
+        "mean_valence": -0.0704,
+        "n": 12
+      },
+      {
+        "day": "2026-10-13",
+        "mean_valence": 0.0611,
+        "n": 20
+      },
+      {
+        "day": "2026-10-29",
+        "mean_valence": 0.4001,
+        "n": 3
+      },
+      {
+        "day": "2026-10-30",
+        "mean_valence": 0.4615,
+        "n": 1
+      },
+      {
+        "day": "2026-10-31",
+        "mean_valence": -0.5648,
+        "n": 1
+      },
+      {
+        "day": "2026-11-01",
+        "mean_valence": 0.3491,
+        "n": 2
+      },
+      {
+        "day": "2026-11-02",
+        "mean_valence": -0.0679,
+        "n": 1
+      },
+      {
+        "day": "2026-11-03",
+        "mean_valence": -0.0094,
+        "n": 2
+      },
+      {
+        "day": "2026-11-04",
+        "mean_valence": -0.2232,
+        "n": 1
+      },
+      {
+        "day": "2026-11-07",
+        "mean_valence": 0.2548,
+        "n": 2
+      },
+      {
+        "day": "2026-11-16",
+        "mean_valence": -0.0082,
+        "n": 1
+      },
+      {
+        "day": "2026-11-17",
+        "mean_valence": 0.0004,
+        "n": 5
+      },
+      {
+        "day": "2026-11-19",
+        "mean_valence": 0.0528,
+        "n": 1
+      },
+      {
+        "day": "2026-11-20",
+        "mean_valence": 0.1924,
+        "n": 3
+      },
+      {
+        "day": "2026-11-21",
+        "mean_valence": 0.1498,
+        "n": 17
+      },
+      {
+        "day": "2026-11-22",
+        "mean_valence": -0.5939,
+        "n": 2
+      },
+      {
+        "day": "2026-11-23",
+        "mean_valence": 0.0598,
+        "n": 8
+      },
+      {
+        "day": "2026-11-24",
+        "mean_valence": 0.1823,
+        "n": 10
+      },
+      {
+        "day": "2026-11-25",
+        "mean_valence": 0.0227,
+        "n": 1
+      },
+      {
+        "day": "2026-11-26",
+        "mean_valence": 0.2852,
+        "n": 3
+      },
+      {
+        "day": "2026-12-01",
+        "mean_valence": -0.4717,
+        "n": 1
+      },
+      {
+        "day": "2026-12-02",
+        "mean_valence": 0.0649,
+        "n": 1
+      },
+      {
+        "day": "2026-12-03",
+        "mean_valence": 0.1678,
+        "n": 6
+      },
+      {
+        "day": "2026-12-04",
+        "mean_valence": -0.1284,
+        "n": 2
+      },
+      {
+        "day": "2026-12-06",
+        "mean_valence": -0.064,
+        "n": 1
+      },
+      {
+        "day": "2026-12-07",
+        "mean_valence": 0.2145,
+        "n": 2
+      }
+    ],
+    "stance": {
+      "target": "mamdani",
+      "n": 201,
+      "shares": {
+        "against": 0.5274,
+        "neither": 0.3433,
+        "favor": 0.1294
+      },
+      "net": -0.398,
+      "mean_score": -0.3643,
+      "median_score": -0.2884
+    }
+  },
+  "fetched_per_source": {
+    "reddit": 310,
+    "bluesky": 0,
+    "hackernews": 200,
+    "news": 0
+  },
+  "dropped": {
+    "empty_or_removed": 3,
+    "bot": 0,
+    "too_short": 7,
+    "not_english": 9,
+    "off_topic": 285,
+    "duplicate": 5
+  },
+  "notes": [
+    "Reddit: r/nyc did not answer in time",
+    "Reddit: r/politics did not answer in time",
+    "Reddit: r/newyorkcity did not answer in time",
+    "Bluesky skipped: it refused the request (HTTP 403)",
+    "News headlines (GDELT) skipped: it was rate-limiting requests (HTTP 429)"
+  ],
+  "seconds": 92.0
+}

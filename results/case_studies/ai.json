@@ -1,0 +1,348 @@
+{
+  "query": "AI",
+  "params": {
+    "sources": [
+      "reddit",
+      "bluesky",
+      "hackernews",
+      "news"
+    ],
+    "subreddits": [
+      "technology",
+      "artificial",
+      "AskReddit",
+      "Futurology"
+    ],
+    "limit_per_source": 200,
+    "since": null,
+    "until": null,
+    "stance": true,
+    "fast": false,
+    "run_at": "2026-12-08T02:52:26+00:00"
+  },
+  "summary": {
+    "n": 182,
+    "verdict": "mostly positive",
+    "polarity_shares": {
+      "positive": 0.4121,
+      "negative": 0.1484,
+      "neutral_or_mixed": 0.4396
+    },
+    "valence": {
+      "mean": 0.1731,
+      "mean_ci95": [
+        0.1162,
+        0.2294
+      ],
+      "engagement_weighted_mean": 0.1752,
+      "median": 0.1118,
+      "mode_band": "neutral / mixed",
+      "std": 0.3888,
+      "q1": -0.0013,
+      "q3": 0.4536,
+      "iqr": 0.4549,
+      "min": -0.786,
+      "max": 0.9249,
+      "band_shares": {
+        "very negative": 0.033,
+        "negative": 0.1154,
+        "neutral / mixed": 0.4396,
+        "positive": 0.2308,
+        "very positive": 0.1813
+      }
+    },
+    "emotion": {
+      "mode": "neutral",
+      "mode_excluding_neutral": "approval",
+      "median_post_emotion": "confusion",
+      "dominant_counts": {
+        "neutral": 91,
+        "approval": 28,
+        "curiosity": 14,
+        "disapproval": 9,
+        "admiration": 7,
+        "confusion": 7,
+        "optimism": 6,
+        "annoyance": 5,
+        "amusement": 4,
+        "disappointment": 2,
+        "realization": 2,
+        "caring": 1,
+        "joy": 1,
+        "excitement": 1,
+        "love": 1,
+        "surprise": 1,
+        "sadness": 1,
+        "desire": 1
+      },
+      "dominant_shares": {
+        "neutral": 0.5,
+        "approval": 0.1538,
+        "curiosity": 0.0769,
+        "disapproval": 0.0495,
+        "admiration": 0.0385,
+        "confusion": 0.0385,
+        "optimism": 0.033,
+        "annoyance": 0.0275,
+        "amusement": 0.022,
+        "disappointment": 0.011,
+        "realization": 0.011,
+        "caring": 0.0055,
+        "joy": 0.0055,
+        "excitement": 0.0055,
+        "love": 0.0055,
+        "surprise": 0.0055,
+        "sadness": 0.0055,
+        "desire": 0.0055
+      },
+      "expressed_counts": {
+        "approval": 49,
+        "confusion": 24,
+        "curiosity": 23,
+        "disapproval": 12,
+        "admiration": 11,
+        "annoyance": 7,
+        "optimism": 7,
+        "amusement": 5,
+        "love": 3,
+        "realization": 3,
+        "disappointment": 3,
+        "joy": 2,
+        "desire": 2,
+        "caring": 1,
+        "excitement": 1,
+        "surprise": 1,
+        "sadness": 1
+      },
+      "expressed_shares": {
+        "approval": 0.2692,
+        "confusion": 0.1319,
+        "curiosity": 0.1264,
+        "disapproval": 0.0659,
+        "admiration": 0.0604,
+        "annoyance": 0.0385,
+        "optimism": 0.0385,
+        "amusement": 0.0275,
+        "love": 0.0165,
+        "realization": 0.0165,
+        "disappointment": 0.0165,
+        "joy": 0.011,
+        "desire": 0.011,
+        "caring": 0.0055,
+        "excitement": 0.0055,
+        "surprise": 0.0055,
+        "sadness": 0.0055
+      },
+      "express_threshold": 0.25,
+      "posts_expressing_an_emotion": 122,
+      "share_expressing_an_emotion": 0.6703,
+      "share_neutral": 0.5,
+      "mean_profile": {
+        "neutral": 0.3979,
+        "approval": 0.1589,
+        "confusion": 0.0628,
+        "curiosity": 0.0615,
+        "disapproval": 0.0527,
+        "optimism": 0.041,
+        "admiration": 0.0402,
+        "realization": 0.0395,
+        "annoyance": 0.0311,
+        "disappointment": 0.0237,
+        "amusement": 0.0152,
+        "desire": 0.0116,
+        "sadness": 0.0095,
+        "caring": 0.0088,
+        "joy": 0.0081,
+        "love": 0.0078,
+        "surprise": 0.0064,
+        "excitement": 0.0062,
+        "anger": 0.003,
+        "disgust": 0.0023,
+        "fear": 0.002,
+        "nervousness": 0.0019,
+        "gratitude": 0.0018,
+        "relief": 0.0017,
+        "embarrassment": 0.0014,
+        "pride": 0.0012,
+        "remorse": 0.001,
+        "grief": 0.0007
+      },
+      "ekman_shares": {
+        "neutral": 0.5,
+        "joy": 0.2747,
+        "surprise": 0.1319,
+        "anger": 0.0769,
+        "sadness": 0.0165
+      }
+    },
+    "median_post_index": 73,
+    "outliers": {
+      "tukey_fences": [
+        -0.6837,
+        1.136
+      ],
+      "tukey_low": [
+        125,
+        57,
+        126,
+        156
+      ],
+      "tukey_high": [],
+      "outer_fences": [
+        -1.3662,
+        1.8184
+      ],
+      "extreme_low": [],
+      "extreme_high": [],
+      "share_outside_inner_fences": 0.022,
+      "modified_z": [],
+      "rare_emotions": [
+        {
+          "emotion": "caring",
+          "share": 0.0055,
+          "indices": [
+            56
+          ]
+        },
+        {
+          "emotion": "joy",
+          "share": 0.0055,
+          "indices": [
+            88
+          ]
+        },
+        {
+          "emotion": "love",
+          "share": 0.0055,
+          "indices": [
+            114
+          ]
+        },
+        {
+          "emotion": "sadness",
+          "share": 0.0055,
+          "indices": [
+            125
+          ]
+        },
+        {
+          "emotion": "desire",
+          "share": 0.0055,
+          "indices": [
+            157
+          ]
+        },
+        {
+          "emotion": "disappointment",
+          "share": 0.011,
+          "indices": [
+            156
+          ]
+        },
+        {
+          "emotion": "realization",
+          "share": 0.011,
+          "indices": [
+            153
+          ]
+        },
+        {
+          "emotion": "amusement",
+          "share": 0.022,
+          "indices": [
+            4,
+            41,
+            82
+          ]
+        },
+        {
+          "emotion": "annoyance",
+          "share": 0.0275,
+          "indices": [
+            12,
+            3,
+            63
+          ]
+        }
+      ],
+      "most_negative": [
+        125,
+        57,
+        126,
+        156,
+        47
+      ],
+      "most_positive": [
+        173,
+        112,
+        113,
+        114,
+        17
+      ]
+    },
+    "by_source_counts": {
+      "hackernews": 182
+    },
+    "by_source": {
+      "hackernews": {
+        "n": 182,
+        "mean_valence": 0.1731,
+        "median_valence": 0.1118,
+        "mode_emotion": "approval",
+        "share_negative": 0.1484,
+        "share_positive": 0.4121
+      }
+    },
+    "baseline": {
+      "vader_mean": 0.2981,
+      "vader_median": 0.4294,
+      "pearson_r_valence_vs_vader": 0.4179,
+      "sign_agreement_when_both_take_a_side": 0.7895,
+      "n_both_take_a_side": 95
+    },
+    "timeline": [
+      {
+        "day": "2026-12-07",
+        "mean_valence": 0.1739,
+        "n": 40
+      },
+      {
+        "day": "2026-12-08",
+        "mean_valence": 0.1729,
+        "n": 142
+      }
+    ],
+    "stance": {
+      "target": "AI",
+      "n": 182,
+      "shares": {
+        "neither": 0.5714,
+        "against": 0.2637,
+        "favor": 0.1648
+      },
+      "net": -0.0989,
+      "mean_score": -0.0976,
+      "median_score": -0.0053
+    }
+  },
+  "fetched_per_source": {
+    "reddit": 0,
+    "bluesky": 0,
+    "hackernews": 200,
+    "news": 0
+  },
+  "dropped": {
+    "empty_or_removed": 0,
+    "bot": 0,
+    "too_short": 0,
+    "not_english": 1,
+    "off_topic": 17,
+    "duplicate": 0
+  },
+  "notes": [
+    "Reddit skipped: no answer within 90 seconds",
+    "Bluesky skipped: it refused the request (HTTP 403)",
+    "News headlines (GDELT) skipped: GDELT rejects search words shorter than three letters"
+  ],
+  "seconds": 90.1
+}

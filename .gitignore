@@ -1,0 +1,23 @@
+# secrets and local environment: never commit
+.env
+.venv/
+.cache/
+logs/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+
+# Raw collected text is not published. Every collector re-fetches it
+# (see scripts/reproduce.sh); only aggregated results are in the repo.
+data/election/news.csv
+data/election/posted_headlines.csv
+data/election/reddit.csv
+data/market/wsb_comments.csv
+data/market/prices.csv
+data/goemotions/
+data/annotation/
+results/election/news_labels.csv
+results/election/reddit_labels.csv
+results/framing/framed_headlines.csv
+results/reads/
